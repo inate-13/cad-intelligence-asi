@@ -1,0 +1,16 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('Sample STEP file for testing'),'2;1');
+FILE_NAME('sample.step','2026-10-23T00:00:00',('Author'),('Org'),'ProcessorX','SystemY','');
+FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'));
+ENDSEC;
+DATA;
+#1=CARTESIAN_POINT('',(0.,0.,0.));
+#2=CARTESIAN_POINT('',(100.,0.,0.));
+#3=CARTESIAN_POINT('',(100.,50.,0.));
+#4=LINE('',#1,#2);
+#5=LINE('',#2,#3);
+#6=PRODUCT('BRACKET-01','BRACKET-01','',(#7));
+#9=(LENGTH_UNIT()NAMED_UNIT(*)SI_UNIT(.MILLI.,.METRE.));
+ENDSEC;
+END-ISO-10303-21;
