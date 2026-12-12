@@ -1,5 +1,7 @@
 # CAD Intelligence & Engineering Drawing Analyzer
 
+LIVE - https://cad-intelligence-v0rl.onrender.com/
+
 Upload a DXF or STEP file, get back directly-extracted metadata plus a
 clearly-labeled AI summary of it. No database — each request is
 self-contained; the JSON export is just the same response serialized
